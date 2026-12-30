@@ -22,13 +22,13 @@
     "url": "https://www.airunfast.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.airunfast.com.ico",
     "slug": "airunfast",
-    "status": "up",
-    "uptime": "69.67%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "69.69%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "55.44%",
-    "time": 812,
+    "uptimeYear": "55.55%",
+    "time": 811,
     "timeDay": 442,
     "timeWeek": 407,
     "timeMonth": 491,
@@ -212,7 +212,8 @@
       "2026-10-11": 16,
       "2026-10-23": 21,
       "2026-11-02": 103,
-      "2026-11-23": 15
+      "2026-11-23": 15,
+      "2026-12-30": 0
     }
   },
   {
